@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://cvy86gvqo3u0n"]
+
+[ext_resource type="Texture2D" uid="uid://dnlma78re5dru" path="res://ppd.jpg" id="1_mehiu"]
+[ext_resource type="Script" uid="uid://bjftg6fj566jf" path="res://sprite_2d.gd" id="2_lt4yx"]
+
+[node name="Sprite2D" type="Sprite2D" unique_id=246871134]
+position = Vector2(416, 311)
+texture = ExtResource("1_mehiu")
+script = ExtResource("2_lt4yx")
